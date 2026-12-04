@@ -12,7 +12,7 @@ random project made by vidan pinto and akhil valavan for hack club harvest :D
 | TAB - skill tree (shift+click buys as many as you can)
 | ctrl + scroll wheel up or down - zoom
 | SPACE or click - quick time event
-| ESC | pause, volume, **dev cheats** |
+| ESC | pause, volume, admin hax
 
 CREDITS:
 particles/  Kenney Particle Pack (CC0) https://kenney.nl/assets/particle-pack
