@@ -4,8 +4,10 @@
 [ext_resource type="PackedScene" uid="uid://d3o5u4ckpxkst" path="res://Scenes/daven.tscn" id="2_8gbba"]
 [ext_resource type="Texture2D" uid="uid://dso1cbd2e7ofj" path="res://imgs/coob.png" id="2_jjvhh"]
 [ext_resource type="Script" uid="uid://c8sk20xjtqwl7" path="res://Scenes/HUD.gd" id="2_kry3j"]
+[ext_resource type="Script" path="res://Scenes/main.gd" id="5_main"]
 
 [node name="Main" type="Node2D" unique_id=707484614]
+script = ExtResource("5_main")
 
 [node name="Bedrock" parent="." unique_id=1326559206 instance=ExtResource("1_bo1nx")]
 position = Vector2(-153, 401)
@@ -50,5 +52,4 @@ text = "gotta go fast"
 [node name="davenog" parent="." unique_id=1043932947 instance=ExtResource("2_8gbba")]
 position = Vector2(-196, 313)
 
-[connection signal="pressed" from="overlay/HBoxContainer2/Button" to="overlay" method="_on_button_pressed"]
 [connection signal="toggled" from="overlay/HBoxContainer2/Button" to="overlay" method="_on_button_toggled"]

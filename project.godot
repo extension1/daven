@@ -10,12 +10,16 @@ config_version=5
 
 [application]
 
-config/name="harvest"
-run/main_scene="uid://c2g4cuboxv342"
+config/name="daven vibecode"
+run/main_scene="res://Scenes/title.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 boot_splash/show_image=false
 config/icon="res://icon.svg"
-boot_splash/main_scene="uid://c2g4cuboxv342"
+
+[autoload]
+
+Game="*res://Scenes/game.gd"
+Sfx="*res://Scenes/sfx.gd"
 
 [display]
 

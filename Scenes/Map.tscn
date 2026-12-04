@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://bb8yfjx4w1pc6" path="res://imgs/unbroken pixel.png" id="2_7yn8b"]
 [ext_resource type="Texture2D" uid="uid://bk8op0dqxley7" path="res://imgs/frame.png" id="3_etk83"]
 [ext_resource type="Shader" uid="uid://cfc1wgh15at78" path="res://Scenes/glowshader.gdshader" id="4_qumfl"]
-[ext_resource type="Script" uid="uid://dgkci4kjb5icb" path="res://chunkgen/iteration1.gd" id="5_r08cw"]
+[ext_resource type="Script" uid="uid://dgkci4kjb5icb" path="res://addons/iteration1.gd" id="5_r08cw"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s486e"]
 texture = ExtResource("1_s486e")
