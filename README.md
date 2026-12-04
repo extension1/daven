@@ -1,5 +1,7 @@
 <img width="240" height="240" alt="daven-removebg-preview" src="https://github.com/user-attachments/assets/f1acc5a8-19ef-4ae1-966a-854094999156" />
 
+some 190-230h of straight codemaxxing later from not knowing what a node2d was in godot to this. welp here it is
+
 random project made by vidan pinto and akhil valavan for hack club harvest :D
 
 ## controls
