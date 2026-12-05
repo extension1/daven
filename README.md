@@ -1,4 +1,3 @@
-github repo for all yall nerds: https://github.com/extension1/daven
 
 lore: see, this one hedgehog called Daven played a bit... tooo much... minecraft. And somehow, managed to make a sort of multiversal portal. Now he's trapped a bajillion feet underground under a million bricks. Help him get out, would ya?
 
