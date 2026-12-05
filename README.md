@@ -1,3 +1,5 @@
+<img width="137" height="102" alt="davenaven" src="https://github.com/user-attachments/assets/4c07c309-7bce-47cf-994c-999cf7fb0812" />
+
 
 lore: see, this one hedgehog called Daven played a bit... tooo much... minecraft. And somehow, managed to make a sort of multiversal portal. Now he's trapped a bajillion feet underground under a million bricks. Help him get out, would ya?
 
